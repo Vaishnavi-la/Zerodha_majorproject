@@ -234,6 +234,11 @@ app.post("/updateFunds", async (req, res) => {
 });
 
 // -------------------- START SERVER --------------------
+
+app.get("/", (req, res) => {
+  res.send("Zerodha Backend is running!");
+});
+
 mongoose
   .connect(MONGO_URL)
   .then(() => {

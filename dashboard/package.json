@@ -1,4 +1,9 @@
 {
+
+    "scripts": {
+      "start": "node index.js"
+    }
+
   "name": "dashboard",
   "version": "0.1.0",
   "private": true,
