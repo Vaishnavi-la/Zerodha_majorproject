@@ -1,7 +1,7 @@
 import React, { useState, useEffect, createContext } from "react";
 import axios from "axios";
 
-const API = "https://zerodha-majorproject-yb4q.onrender.com";
+const API = "https://zerodha-majorpro.onrender.com";
 
 export const GeneralContext = createContext();
 
