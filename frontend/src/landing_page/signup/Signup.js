@@ -11,20 +11,28 @@ function Signup() {
     e.preventDefault();
     setMessage("");
     try {
-      await axios.post("https://zerodha-majorproject-yb4q.onrender.com/signup", { name, email, password });
+      await axios.post("https://zerodha-majorpro.onrender.com/signup", {
+        name,
+        email,
+        password,
+      });
       setMessage("Account created! Redirecting to dashboard...");
       setTimeout(() => {
-        window.location.href = "http://localhost:3000";
+        window.location.href = "https://zerodha-majorpro-1.onrender.com";
       }, 1000);
     } catch (err) {
-      setMessage(err.response?.data?.message || "Signup failed. Check if backend is running.");
+      setMessage(
+        err.response?.data?.message || "Signup failed. Check if backend is running."
+      );
     }
   };
 
   return (
     <div className="container py-5" style={{ maxWidth: "440px" }}>
       <h2 className="mb-3">Open your account</h2>
-      <p className="text-muted mb-4">Sign up once and access the live trading dashboard.</p>
+      <p className="text-muted mb-4">
+        Sign up once and access the live trading dashboard.
+      </p>
 
       {message && <div className="alert alert-info py-2">{message}</div>}
 
