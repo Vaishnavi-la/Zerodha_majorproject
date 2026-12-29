@@ -11,7 +11,7 @@ function Signup() {
     e.preventDefault();
     setMessage("");
     try {
-      await axios.post("http://localhost:3002/signup", { name, email, password });
+      await axios.post("https://zerodha-majorproject-yb4q.onrender.com/signup", { name, email, password });
       setMessage("Account created! Redirecting to dashboard...");
       setTimeout(() => {
         window.location.href = "http://localhost:3000";
